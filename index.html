@@ -492,9 +492,9 @@
             </a>
             <p class="dl-platform-note">Apple silicon · macOS 11 or later · DMG · 116 MB</p>
             <ol class="install-steps">
-              <li>Open the downloaded <strong>Cralitic-2.0.0-macOS-arm64.dmg</strong> and drag Cralitic to your Applications folder.</li>
-              <li>The first time you open it, macOS will show <em>"Cralitic is damaged and can't be opened."</em> This is a Gatekeeper warning for unsigned apps — the file is fine.</li>
-              <li>Open <strong>Terminal</strong> (search Spotlight for it) and run this command to clear the flag:
+              <li><span class="step-body">Open the downloaded <strong>Cralitic-2.0.0-macOS-arm64.dmg</strong> and drag Cralitic to your Applications folder.</span></li>
+              <li><span class="step-body">The first time you open it, macOS will show <em>"Cralitic is damaged and can't be opened."</em> This is a Gatekeeper warning for unsigned apps — the file is fine.</span></li>
+              <li><span class="step-body">Open <strong>Terminal</strong> (search Spotlight for it) and run this command to clear the flag:
                 <div class="code-block">
                   <code id="mac-cmd">xattr -cr /Applications/Cralitic.app</code>
                   <button class="copy-btn" onclick="copyCmd('mac-cmd', this)" aria-label="Copy command">
@@ -502,8 +502,8 @@
                     Copy
                   </button>
                 </div>
-              </li>
-              <li>Open Cralitic normally from Applications — it will launch without any warning.</li>
+              </span></li>
+              <li><span class="step-body">Open Cralitic normally from Applications — it will launch without any warning.</span></li>
             </ol>
             <p class="install-note">For every future update, run the same <code>xattr -cr /Applications/Cralitic.app</code> command after installing the new version.</p>
           </div>
@@ -521,9 +521,9 @@
             </div>
             <p class="dl-platform-note">Windows x64 · Installer or portable EXE · ~116 MB</p>
             <ol class="install-steps">
-              <li>Run the downloaded <strong>Cralitic-2.0.0-Windows-x64.exe</strong> installer.</li>
-              <li>Windows SmartScreen may show <em>"Windows protected your PC."</em> This appears for apps without a code-signing certificate. Click <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
-              <li>Follow the installer prompts. Cralitic will appear in your Start menu when done.</li>
+              <li><span class="step-body">Run the downloaded <strong>Cralitic-2.0.0-Windows-x64.exe</strong> installer.</span></li>
+              <li><span class="step-body">Windows SmartScreen may show <em>"Windows protected your PC."</em> This appears for apps without a code-signing certificate. Click <strong>More info</strong>, then <strong>Run anyway</strong>.</span></li>
+              <li><span class="step-body">Follow the installer prompts. Cralitic will appear in your Start menu when done.</span></li>
             </ol>
             <p class="install-note">The portable version needs no installation — just run the EXE directly and Cralitic will start.</p>
           </div>
