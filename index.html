@@ -1,0 +1,526 @@
+<!doctype html>
+<html lang="en" data-theme="dark" data-palette="ocean">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta name="description" content="Cralitic is a fast, private desktop browser for macOS and Windows with built-in tools, live home widgets, overlay sidebars, and 18 ambient color themes.">
+  <meta name="theme-color" content="#080b14">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data:; style-src 'self' 'unsafe-inline'; script-src 'self'; object-src 'none'; base-uri 'self'">
+  <title>Cralitic — A faster, quieter browser with its tools built in</title>
+  <link rel="icon" href="assets/app-icon.png">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <a class="skip-link" href="#main">Skip to content</a>
+
+  <div class="ambient" aria-hidden="true">
+    <span class="blob blob-a"></span>
+    <span class="blob blob-b"></span>
+    <span class="blob blob-c"></span>
+  </div>
+  <div class="grid-overlay" aria-hidden="true"></div>
+
+  <header class="site-header" id="top">
+    <div class="container nav">
+      <a class="brand" href="#top" aria-label="Cralitic home">
+        <img src="assets/cralitic-logo.png" alt="" class="brand-logo">
+        <span>Cralitic</span>
+      </a>
+      <nav class="nav-links" aria-label="Primary">
+        <a href="#why">Why Cralitic</a>
+        <a href="#tools">Tools</a>
+        <a href="#overlay">Sidebars</a>
+        <a href="#themes">Themes</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#qa">Q&amp;A</a>
+        <a href="#contact">Contact</a>
+      </nav>
+      <div class="nav-actions">
+        <a class="nav-pill" href="#download">Get Cralitic</a>
+      </div>
+    </div>
+  </header>
+
+  <main id="main">
+    <section class="hero container">
+      <div class="hero-copy">
+        <div class="eyebrow"><span class="pulse-dot"></span> Cralitic 2.0.0 · UI 1 · Built for macOS &amp; Windows</div>
+        <h1>A faster, quieter browser.<br><span class="gradient-text">Everything you need, beside the page.</span></h1>
+        <p class="lead">Cralitic brings notes, tasks, passwords, clipboard history, reading lists and Cralitic Agent into one calm desktop workspace — with a live home page, adaptive sidebars, and privacy that works by default.</p>
+        <div class="hero-actions">
+          <a class="btn btn-primary" href="#tools">
+            Explore the tools
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 12h14M13 6l6 6-6 6"/></svg>
+          </a>
+          <a class="btn btn-ghost" href="#themes">See themes &amp; palettes</a>
+        </div>
+        <div class="hero-pills" aria-label="Highlights">
+          <span>14 built-in tools</span>
+          <span>18 ambient palettes</span>
+          <span>Overlay or push sidebars</span>
+          <span>Local-first storage</span>
+        </div>
+      </div>
+
+      <div class="hero-visual">
+        <div class="orbit orbit-one" aria-hidden="true"></div>
+        <div class="orbit orbit-two" aria-hidden="true"></div>
+        <div class="float-chip chip-top">
+          <span class="chip-dot"></span>
+          Live home · weather, news &amp; recent pages
+        </div>
+        <div class="float-chip chip-bottom">
+          <span class="chip-icon">
+            <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4zM9 5v14"/></svg>
+          </span>
+          Overlay sidebars · new in 2.0
+        </div>
+        <figure class="shot-frame hero-frame">
+          <img src="assets/screenshots/hero.webp" alt="Cralitic dark Ocean Blue theme showing the live home page, bookmarks sidebar and tools rail" width="2498" height="1680" fetchpriority="high">
+        </figure>
+        <div class="hero-glow" aria-hidden="true"></div>
+      </div>
+
+      <div class="stats-strip" aria-label="Cralitic at a glance">
+        <div class="stat"><strong>14</strong><span>Tools in the right rail</span></div>
+        <div class="stat"><strong>18</strong><span>Ambient color palettes</span></div>
+        <div class="stat"><strong>3</strong><span>Appearance modes</span></div>
+        <div class="stat"><strong>0</strong><span>Accounts needed to browse</span></div>
+      </div>
+    </section>
+
+    <section class="section" id="why">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Why Cralitic</div>
+          <h2>One window. Less tab sprawl. More focus.</h2>
+          <p>Most browsers stop at the address bar. Cralitic puts the small things you reach for all day right beside the page — without turning your desktop into a pile of subscriptions and extensions.</p>
+        </div>
+
+        <div class="feature-grid">
+          <article class="feature-card">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="4" width="18" height="16" rx="3"/><path d="M9 4v16M15 9h2M15 13h2"/></svg>
+            </div>
+            <h3>Two sidebars, one workspace</h3>
+            <p>The left sidebar keeps bookmarks and tabs close. The right rail holds the tools you use while reading, writing, and researching — each in a focused panel.</p>
+          </article>
+          <article class="feature-card">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4.4-2.9 7.4-7 9-4.1-1.6-7-4.6-7-9V6l7-3z"/><path d="M9 12l2.1 2.1L15.5 9.5"/></svg>
+            </div>
+            <h3>Private by default</h3>
+            <p>Block known trackers and ad networks, send GPC and Do Not Track signals, prefer HTTPS, strip tracking parameters, and keep your data on your device.</p>
+          </article>
+          <article class="feature-card">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 6h16v12H4z"/><path d="M8 10h8M8 14h5"/></svg>
+            </div>
+            <h3>A home page that works for you</h3>
+            <p>Live weather, headlines, recent pages, bookmarks, and a quick Cralitic Agent prompt make every new tab useful from the first second.</p>
+          </article>
+          <article class="feature-card">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M9 5v14"/><path d="M14 10h3M14 14h3"/></svg>
+            </div>
+            <h3>Sidebars that stay out of the way</h3>
+            <p>Choose <strong>Push</strong> to move the page aside, or <strong>Overlay</strong> to let the sidebar float above it. Pin the left sidebar whenever you want a stable workspace.</p>
+          </article>
+          <article class="feature-card">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v4M12 16v4M4 12h4M16 12h4"/><circle cx="12" cy="12" r="3.2"/><path d="M18.5 5.5l-2 2M7.5 18.5l-2 2M18.5 18.5l-2-2M7.5 5.5l-2-2"/></svg>
+            </div>
+            <h3>Cralitic Agent, built in</h3>
+            <p>Ask questions, draft text, and work with the page in front of you from the right sidebar. Bring your own model setup and keep the conversation beside the content.</p>
+          </article>
+          <article class="feature-card">
+            <div class="card-icon">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 5h14v14H5z"/><path d="M9 9h6M9 13h6M9 17h4"/></svg>
+            </div>
+            <h3>Small details, done well</h3>
+            <p>Split view, private tabs, drag-to-reorder bookmarks and tabs, reader-friendly pages, custom menus, Touch ID password lock, and keyboard shortcuts throughout.</p>
+          </article>
+        </div>
+      </div>
+    </section>
+
+    <section class="section tools-section" id="tools">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">The tools</div>
+          <h2>Fourteen tools, already in the rail.</h2>
+          <p>No add-on store to browse. Open the right sidebar and pick the tool you need — it is stored locally and designed to feel like part of the browser, not a website bolted on.</p>
+        </div>
+
+        <div class="tool-rail" aria-label="Built-in Cralitic tools">
+          <div class="tool-pill" title="Browse and search pages you have visited.">
+            <span class="tool-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="8.5"/><path d="M12 7.5V12l3 1.8"/></svg></span>
+            <span>History</span>
+          </div>
+          <div class="tool-pill" title="Keep favourite sites one click away, with folders and drag ordering.">
+            <span class="tool-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4.5h12v15l-6-4-6 4z"/></svg></span>
+            <span>Bookmarks</span>
+          </div>
+          <div class="tool-pill" title="Save articles for later, with an optional reader view.">
+            <span class="tool-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 4.5h9a3 3 0 013 3V20H8a3 3 0 01-3-3z"/><path d="M8.5 9h5M8.5 13h5"/></svg></span>
+            <span>Reading List</span>
+          </div>
+          <div class="tool-pill" title="Follow feeds and headlines without leaving the browser.">
+            <span class="tool-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M5 11a8 8 0 018 8M5 5a14 14 0 0114 14"/><circle cx="6" cy="18" r="1.2" fill="currentColor" stroke="none"/></svg></span>
+            <span>Feeds</span>
+          </div>
+          <div class="tool-pill" title="Track downloads, open files, or reveal them in Finder or Explorer.">
+            <span class="tool-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M8 11l4 4 4-4M5 19h14"/></svg></span>
+            <span>Downloads</span>
+          </div>
+          <div class="tool-pill" title="Save logins locally, generate strong passwords, and check password health.">
+            <span class="tool-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="8.5" cy="12" r="4"/><path d="M12.5 12H20M17 12v3M20 12v2"/></svg></span>
+            <span>Passwords</span>
+          </div>
+          <div class="tool-pill" title="Clipboard history with pause and auto-clear for sensitive text.">
+            <span class="tool-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="5" y="4.5" width="14" height="16" rx="2"/><path d="M9 4.5h6v3H9zM8.5 11h7M8.5 15h5"/></svg></span>
+            <span>Clipboard</span>
+          </div>
+          <div class="tool-pill" title="A quick scratchpad that saves automatically on your device.">
+            <span class="tool-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 4h12v16H6z"/><path d="M9 8h6M9 12h6M9 16h4"/></svg></span>
+            <span>Notes</span>
+          </div>
+          <div class="tool-pill" title="A compact to-do list beside the page.">
+            <span class="tool-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="4" width="16" height="16" rx="3"/><path d="M8 12l2.5 2.5L16 9"/></svg></span>
+            <span>Tasks</span>
+          </div>
+          <div class="tool-pill" title="Grammar suggestions and a lightweight writing check.">
+            <span class="tool-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 18l4.5-12h1L14 18M5.6 14h6.8"/><path d="M15 16l2 2 4-4"/></svg></span>
+            <span>Grammar</span>
+          </div>
+          <div class="tool-pill" title="Capture the page or a region and find screenshots later.">
+            <span class="tool-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3.5" y="5" width="17" height="14" rx="2.5"/><circle cx="9" cy="10" r="1.5"/><path d="M4 17l5-4 3.5 2.5L16 12l4 4"/></svg></span>
+            <span>Screenshots</span>
+          </div>
+          <div class="tool-pill" title="Chat with Cralitic Agent while you browse.">
+            <span class="tool-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l1.8 4.7L18.5 9.5l-4.7 1.8L12 16l-1.8-4.7L5.5 9.5l4.7-1.8z"/><path d="M18 15l.9 2.1L21 18l-2.1.9L18 21l-.9-2.1L15 18l2.1-.9z"/></svg></span>
+            <span>Agent</span>
+          </div>
+          <div class="tool-pill" title="Trackers, cookies, HTTPS-first, tracking parameters, and privacy signals.">
+            <span class="tool-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 3l7 3v6c0 4.4-2.9 7.4-7 9-4.1-1.6-7-4.6-7-9V6z"/><path d="M9 12l2 2 4-4"/></svg></span>
+            <span>Privacy</span>
+          </div>
+          <div class="tool-pill" title="A built-in guide to shortcuts and features.">
+            <span class="tool-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><circle cx="12" cy="12" r="9"/><path d="M9.6 9.2a2.5 2.5 0 114.1 1.9c-.9.6-1.7 1.2-1.7 2.4"/><circle cx="12" cy="17" r=".8" fill="currentColor" stroke="none"/></svg></span>
+            <span>Help</span>
+          </div>
+        </div>
+
+        <div class="shot-grid">
+          <figure class="shot-card">
+            <div class="shot-img"><img src="assets/screenshots/tools-tasks.webp" alt="Cralitic Tasks panel showing open and completed tasks in the right sidebar" width="2498" height="1680" loading="lazy"></div>
+            <figcaption>
+              <strong>Tasks</strong>
+              <span>Plan the day beside the page — check things off, add new to-dos, and keep everything in one place.</span>
+            </figcaption>
+          </figure>
+          <figure class="shot-card">
+            <div class="shot-img"><img src="assets/screenshots/tools-notes.webp" alt="Cralitic Notes panel with autosaving notes in the right sidebar" width="2498" height="1680" loading="lazy"></div>
+            <figcaption>
+              <strong>Notes</strong>
+              <span>A scratchpad that saves as you type. Capture snippets, drafts, and ideas without opening another app.</span>
+            </figcaption>
+          </figure>
+          <figure class="shot-card">
+            <div class="shot-img"><img src="assets/screenshots/tools-passwords.webp" alt="Cralitic Passwords tool showing the built-in password generator" width="2498" height="1680" loading="lazy"></div>
+            <figcaption>
+              <strong>Passwords</strong>
+              <span>Generate strong passwords locally, save logins on your device, and review health and breach checks.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="overlay">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Sidebar layout · New in 2.0</div>
+          <h2>Push the page. Or let the sidebar float.</h2>
+          <p>Choose how each sidebar behaves. Push keeps a traditional, stable layout. Overlay lets the sidebar glide above the page without moving a single pixel of content — ideal for quick notes and tools while you read.</p>
+        </div>
+
+        <div class="mode-grid">
+          <article class="mode-card">
+            <div class="mode-badge">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M4 5h16v14H4z"/><path d="M9 5v14"/><path d="M13 12h5M15.5 9.5L18 12l-2.5 2.5"/></svg>
+            </div>
+            <h3>Push content</h3>
+            <p>The browser page slides aside as the sidebar opens, so the sidebar and page never overlap. Great for pinning the left sidebar while you work.</p>
+          </article>
+          <article class="mode-card">
+            <div class="mode-badge">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="4" y="5" width="16" height="14" rx="2"/><path d="M10 5v14"/><path d="M13 10h4M13 14h4"/></svg>
+            </div>
+            <h3>Overlay content</h3>
+            <p>The sidebar floats above the page with a soft shadow while the page stays exactly where it is. The left and right sidebars choose this independently.</p>
+          </article>
+          <article class="mode-card">
+            <div class="mode-badge">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v16M7 9l5-5 5 5"/></svg>
+            </div>
+            <h3>Pin always pushes</h3>
+            <p>Clicking the pin on the left sidebar always reserves space and pushes content — even when the left side is set to Overlay. Unpin to float freely again.</p>
+          </article>
+        </div>
+
+        <div class="overlay-shots">
+          <figure class="shot-card wide">
+            <div class="shot-img"><img src="assets/screenshots/cover-sidebars.webp" alt="Cralitic with both sidebars in overlay mode floating above the home page" width="2498" height="1680" loading="lazy"></div>
+            <figcaption>
+              <strong>Overlay mode in action</strong>
+              <span>Both sidebars float above the page. The home content keeps its full layout while Notes stays open on the right and the left sidebar expands on hover.</span>
+            </figcaption>
+          </figure>
+          <figure class="shot-card wide">
+            <div class="shot-img"><img src="assets/screenshots/settings-layout.webp" alt="Cralitic Settings sidebar layout section with Overlay content selected for left and right sidebars" width="2498" height="1680" loading="lazy"></div>
+            <figcaption>
+              <strong>Set it per side</strong>
+              <span>Settings → Sidebar layout lets you pick Push content or Overlay content for the left and right sidebars separately.</span>
+            </figcaption>
+          </figure>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="themes">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Themes &amp; appearance</div>
+          <h2>Your browser, your atmosphere.</h2>
+          <p>The main theme is <strong>Ocean Blue</strong> in dark mode — deep navy glass with an electric blue glow. Prefer daylight or a different mood? Pick from Dark, Light, or System and 18 ambient palettes, then tune bars and home-cover colors.</p>
+        </div>
+
+        <div class="theme-studio">
+          <div class="theme-controls-card">
+            <div class="eyebrow">Try it on this page</div>
+            <h3>Live theme preview</h3>
+            <p>This page mirrors the app's palette system. The default is Ocean Blue in dark mode — switch appearance or tap a palette to preview it live.</p>
+
+            <div class="control-row">
+              <span class="control-label">Appearance</span>
+              <div class="segmented" id="themeToggle" role="group" aria-label="Appearance">
+                <button type="button" data-theme-choice="dark" aria-pressed="true">Dark</button>
+                <button type="button" data-theme-choice="light" aria-pressed="false">Light</button>
+              </div>
+            </div>
+
+            <div class="control-row palette-head">
+              <span class="control-label">Ambient palette</span>
+              <span class="palette-current" id="paletteCurrent">Ocean Blue</span>
+            </div>
+            <div class="palette-grid" id="paletteGrid" role="group" aria-label="Ambient palette">
+              <button type="button" class="palette-btn" data-palette-choice="ocean" aria-pressed="true"><span class="swatch" style="--s1:#0040ff;--s2:#0094ff;--s3:#0055cc"></span>Ocean Blue</button>
+              <button type="button" class="palette-btn" data-palette-choice="aurora" aria-pressed="false"><span class="swatch" style="--s1:#4f46e5;--s2:#06b6d4;--s3:#a855f7"></span>Aurora Violet</button>
+              <button type="button" class="palette-btn" data-palette-choice="emerald" aria-pressed="false"><span class="swatch" style="--s1:#059669;--s2:#0ea5e9;--s3:#14b8a6"></span>Emerald Mist</button>
+              <button type="button" class="palette-btn" data-palette-choice="sunset" aria-pressed="false"><span class="swatch" style="--s1:#ea580c;--s2:#ec4899;--s3:#f59e0b"></span>Sunset Ember</button>
+              <button type="button" class="palette-btn" data-palette-choice="graphite" aria-pressed="false"><span class="swatch" style="--s1:#334155;--s2:#475569;--s3:#1e293b"></span>Graphite Slate</button>
+              <button type="button" class="palette-btn" data-palette-choice="rose" aria-pressed="false"><span class="swatch" style="--s1:#be185d;--s2:#f472b6;--s3:#fb7185"></span>Rose Quartz</button>
+              <button type="button" class="palette-btn" data-palette-choice="forest" aria-pressed="false"><span class="swatch" style="--s1:#15803d;--s2:#4ade80;--s3:#0d9488"></span>Forest Canopy</button>
+              <button type="button" class="palette-btn" data-palette-choice="midnight" aria-pressed="false"><span class="swatch" style="--s1:#0f172a;--s2:#0369a1;--s3:#1e3a8a"></span>Midnight Sky</button>
+              <button type="button" class="palette-btn" data-palette-choice="amber" aria-pressed="false"><span class="swatch" style="--s1:#b45309;--s2:#fbbf24;--s3:#f97316"></span>Amber Glow</button>
+              <button type="button" class="palette-btn" data-palette-choice="lavender" aria-pressed="false"><span class="swatch" style="--s1:#6d28d9;--s2:#c4b5fd;--s3:#f0abfc"></span>Lavender Haze</button>
+              <button type="button" class="palette-btn" data-palette-choice="coral" aria-pressed="false"><span class="swatch" style="--s1:#e11d48;--s2:#fb923c;--s3:#fda4af"></span>Coral Reef</button>
+              <button type="button" class="palette-btn" data-palette-choice="teal" aria-pressed="false"><span class="swatch" style="--s1:#0f766e;--s2:#22d3ee;--s3:#5eead4"></span>Nordic Teal</button>
+              <button type="button" class="palette-btn" data-palette-choice="crimson" aria-pressed="false"><span class="swatch" style="--s1:#881337;--s2:#e11d48;--s3:#be123c"></span>Crimson Noir</button>
+              <button type="button" class="palette-btn" data-palette-choice="indigo" aria-pressed="false"><span class="swatch" style="--s1:#312e81;--s2:#4f46e5;--s3:#6366f1"></span>Deep Indigo</button>
+              <button type="button" class="palette-btn" data-palette-choice="mint" aria-pressed="false"><span class="swatch" style="--s1:#047857;--s2:#6ee7b7;--s3:#2dd4bf"></span>Glacier Mint</button>
+              <button type="button" class="palette-btn" data-palette-choice="copper" aria-pressed="false"><span class="swatch" style="--s1:#78350f;--s2:#d97706;--s3:#b45309"></span>Warm Copper</button>
+              <button type="button" class="palette-btn" data-palette-choice="cobalt" aria-pressed="false"><span class="swatch" style="--s1:#1e3a8a;--s2:#2563eb;--s3:#38bdf8"></span>Cobalt Frost</button>
+              <button type="button" class="palette-btn" data-palette-choice="plum" aria-pressed="false"><span class="swatch" style="--s1:#581c87;--s2:#7e22ce;--s3:#d946ef"></span>Velvet Plum</button>
+            </div>
+            <p class="fine-print">Also inside Cralitic: Dark → Light → System via the toolbar button, plus custom colors for the top/side bars and the home cover.</p>
+          </div>
+
+          <div class="theme-previews">
+            <figure class="shot-card">
+              <div class="shot-img"><img src="assets/screenshots/settings-themes.webp" alt="Cralitic Settings Appearance section showing theme choices, 18 palette swatches and color pickers" width="2498" height="1680" loading="lazy"></div>
+              <figcaption>
+                <strong>Appearance settings</strong>
+                <span>Dark, Light or System, all 18 palettes, and custom bar and home-cover colors live in one panel.</span>
+              </figcaption>
+            </figure>
+            <figure class="shot-card">
+              <div class="shot-img"><img src="assets/screenshots/light-theme.webp" alt="Cralitic in light mode with the Emerald Mist palette and History open" width="2498" height="1680" loading="lazy"></div>
+              <figcaption>
+                <strong>Light + Emerald Mist</strong>
+                <span>The same layout and tools in a bright, airy finish — with the History panel open on the right.</span>
+              </figcaption>
+            </figure>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="privacy">
+      <div class="container">
+        <div class="privacy-card">
+          <div class="privacy-copy">
+            <div class="eyebrow">Privacy &amp; security</div>
+            <h2>Private by design, not by add-on.</h2>
+            <p>Cralitic keeps your browsing data on your device and gives you clear controls for the things that matter. No account is required to browse, and your tools stay useful offline.</p>
+            <div class="privacy-tags">
+              <span>Local storage</span>
+              <span>Encrypted passwords</span>
+              <span>GPC + DNT</span>
+              <span>HTTPS-first</span>
+            </div>
+          </div>
+          <ul class="check-list">
+            <li><span class="check-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12l4 4 8-8"/></svg></span><div><strong>Tracker &amp; ad blocking</strong><span>Block known trackers and ad networks, plus optional third-party cookie blocking.</span></div></li>
+            <li><span class="check-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12l4 4 8-8"/></svg></span><div><strong>HTTPS-first &amp; clean links</strong><span>Upgrade HTTP to HTTPS when possible and strip common tracking parameters before pages load.</span></div></li>
+            <li><span class="check-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12l4 4 8-8"/></svg></span><div><strong>Passwords with Touch ID lock</strong><span>Save logins locally, generate strong passwords, and require Touch ID before opening Passwords.</span></div></li>
+            <li><span class="check-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12l4 4 8-8"/></svg></span><div><strong>Clipboard &amp; history controls</strong><span>Pause clipboard capture, auto-clear after a set time, and auto-clear browser history on your schedule.</span></div></li>
+            <li><span class="check-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12l4 4 8-8"/></svg></span><div><strong>Private tabs</strong><span>Open private windows with a separate session when you want a clean slate.</span></div></li>
+            <li><span class="check-ic"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M6 12l4 4 8-8"/></svg></span><div><strong>Leak checks that respect you</strong><span>Saved password health checks use k-anonymity — only a 5-character hash prefix leaves your device.</span></div></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="qa">
+      <div class="container">
+        <div class="section-head">
+          <div class="eyebrow">Q&amp;A</div>
+          <h2>Questions &amp; answers.</h2>
+          <p>Quick answers about installing and using Cralitic. Still need a hand? Reach us at <a class="inline-link" href="mailto:cralitic@gmail.com">cralitic@gmail.com</a>.</p>
+        </div>
+
+        <div class="qa-grid">
+          <details class="qa-card" open>
+            <summary>Is Cralitic free to use?</summary>
+            <p>Yes. Cralitic 2.0 is free to download for macOS and Windows, with all 14 built-in tools included. There is no account to create and no subscription to browse.</p>
+          </details>
+          <details class="qa-card">
+            <summary>Does Cralitic need an account or a connection to work?</summary>
+            <p>No account is required. You need an internet connection to browse websites; your notes, tasks, bookmarks, reading list, and help guide stay available offline.</p>
+          </details>
+          <details class="qa-card">
+            <summary>Where is my browsing data stored?</summary>
+            <p>Everything is stored locally in Cralitic's data folder on your device. Saved passwords are encrypted, and backups exclude passwords, the encryption key, and clipboard history.</p>
+          </details>
+          <details class="qa-card">
+            <summary>Does Cralitic Agent send my prompts to the cloud?</summary>
+            <p>No. Cralitic Agent talks to a local Ollama model on your device. Page text is only attached when you enable page context, and your chats stay local until you delete them.</p>
+          </details>
+          <details class="qa-card">
+            <summary>How does the Passwords lock work?</summary>
+            <p>When enabled in Settings, the vault locks immediately and asks for Touch ID on macOS or Windows Hello on Windows before showing, copying, or editing saved logins.</p>
+          </details>
+          <details class="qa-card">
+            <summary>How do I switch between Overlay and Push sidebars?</summary>
+            <p>Open Settings and go to Layout. Overlay floats the sidebar above the page without reflowing it; Push moves the page aside. You can set each sidebar separately and pin the left one.</p>
+          </details>
+          <details class="qa-card">
+            <summary>Can I use my own search engine?</summary>
+            <p>Yes. Open Settings and choose from Google, Bing, DuckDuckGo, Brave Search, Ecosia, or Kagi. The selected engine is used for all omnibox searches.</p>
+          </details>
+          <details class="qa-card">
+            <summary>How do I set up Cralitic Agent?</summary>
+            <p>Install <a class="inline-link" href="https://ollama.com" target="_blank" rel="noopener">Ollama</a> on your machine and pull a model — the default is <code>qwen3.5:4b</code>. Once Ollama is running, open the Agent panel and start chatting. No API key is needed.</p>
+          </details>
+          <details class="qa-card">
+            <summary>Does Cralitic work on Windows?</summary>
+            <p>Yes, fully. Cralitic is built with Electron and runs on both macOS (Apple silicon and Intel) and Windows 10/11 (x64). The Windows installer adds a Start Menu shortcut and an optional desktop icon.</p>
+          </details>
+          <details class="qa-card">
+            <summary>How does tracker blocking work?</summary>
+            <p>Cralitic blocks requests to known ad and tracking domains before they leave your device. You can also enable third-party cookie blocking and GPC/DNT privacy signals in Settings → Privacy.</p>
+          </details>
+          <details class="qa-card">
+            <summary>Can I import my bookmarks from another browser?</summary>
+            <p>Not automatically yet — you can add bookmarks manually or via the Bookmarks panel. Import support is on the roadmap.</p>
+          </details>
+          <details class="qa-card">
+            <summary>How do I report a bug or ask a question?</summary>
+            <p>Email <a class="inline-link" href="mailto:cralitic@gmail.com">cralitic@gmail.com</a> with a short description of what happened and, if you can, the steps to reproduce it.</p>
+          </details>
+        </div>
+      </div>
+    </section>
+
+    <section class="section" id="contact">
+      <div class="container">
+        <div class="contact-card">
+          <div class="contact-copy">
+            <div class="eyebrow">Contact us</div>
+            <h2>We're here to help.</h2>
+            <p>Questions, bug reports, or feedback about Cralitic? Send a message and we'll get back to you.</p>
+          </div>
+          <div class="contact-actions">
+            <a class="contact-email" href="mailto:cralitic@gmail.com">
+              <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="3" y="5" width="18" height="14" rx="3"/><path d="M4 7l8 6 8-6"/></svg>
+              cralitic@gmail.com
+            </a>
+            <a class="btn btn-primary" href="mailto:cralitic@gmail.com">Email Cralitic</a>
+            <span class="contact-note">Opens your default email app — include your system (macOS or Windows) and Cralitic version if relevant.</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section download-section" id="download">
+      <div class="container">
+        <div class="download-card">
+          <div class="download-mark">
+            <img src="assets/cralitic-logo.png" alt="Cralitic logo">
+          </div>
+          <div class="eyebrow">Cralitic 2.0.0 · UI 1</div>
+          <h2>Browse lighter. Keep everything close.</h2>
+          <p>Built for macOS and Windows. Download the build that matches your machine and bring your tools with you.</p>
+          <div class="download-actions">
+            <a class="btn btn-primary" href="downloads/Cralitic-2.0.0-macOS-arm64.dmg" download>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M8 11l4 4 4-4M5 19h14"/></svg>
+              Download for macOS
+            </a>
+            <a class="btn btn-ghost" href="downloads/Cralitic-2.0.0-Windows-x64.exe" download>
+              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M8 11l4 4 4-4M5 19h14"/></svg>
+              Download for Windows
+            </a>
+          </div>
+          <div class="download-meta">
+            <span>macOS · Apple silicon (DMG)</span>
+            <span>Windows · x64 installer (EXE)</span>
+            <a href="downloads/Cralitic-2.0.0-Windows-Portable-x64.exe" download>Windows Portable</a>
+          </div>
+          <p class="fine-print">Run <code>npm run pack:all</code> in the Cralitic project to rebuild and update these links automatically.</p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <a class="brand" href="#top" aria-label="Cralitic home">
+          <img src="assets/cralitic-logo.png" alt="" class="brand-logo">
+          <span>Cralitic</span>
+        </a>
+        <p>A fast, private desktop browser with its tools built in.</p>
+      </div>
+      <nav class="footer-links" aria-label="Footer">
+        <a href="#why">Why Cralitic</a>
+        <a href="#tools">Tools</a>
+        <a href="#overlay">Sidebars</a>
+        <a href="#themes">Themes</a>
+        <a href="#privacy">Privacy</a>
+        <a href="#qa">Q&amp;A</a>
+        <a href="#contact">Contact</a>
+        <a href="#download">Download</a>
+      </nav>
+      <div class="footer-meta">
+        <span>© 2026 Cralitic</span>
+        <a class="footer-email" href="mailto:cralitic@gmail.com">cralitic@gmail.com</a>
+        <span>Built for macOS &amp; Windows</span>
+      </div>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>
