@@ -233,11 +233,15 @@
 })();
 
 // ---------- copy command buttons ----------
-function copyCmd(id, btn) {
-  var text = document.getElementById(id).textContent;
-  navigator.clipboard.writeText(text).then(function () {
+document.addEventListener('click', function (e) {
+  var btn = e.target.closest('.copy-btn[data-copy]');
+  if (!btn) return;
+  var target = document.getElementById(btn.getAttribute('data-copy'));
+  if (!target) return;
+  navigator.clipboard.writeText(target.textContent.trim()).then(function () {
     var orig = btn.innerHTML;
     btn.innerHTML = '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Copied';
     setTimeout(function () { btn.innerHTML = orig; }, 2000);
   });
-}
+});
+
