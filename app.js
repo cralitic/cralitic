@@ -216,3 +216,28 @@
     items.forEach(function (el) { observer.observe(el); });
   }
 })();
+
+// ---------- download platform tabs ----------
+(function () {
+  var tabs = document.querySelectorAll('.dl-tab');
+  var panels = document.querySelectorAll('.dl-panel');
+  tabs.forEach(function (tab) {
+    tab.addEventListener('click', function () {
+      tabs.forEach(function (t) { t.classList.remove('active'); t.setAttribute('aria-selected', 'false'); });
+      panels.forEach(function (p) { p.classList.remove('active'); });
+      tab.classList.add('active');
+      tab.setAttribute('aria-selected', 'true');
+      document.getElementById(tab.getAttribute('aria-controls')).classList.add('active');
+    });
+  });
+})();
+
+// ---------- copy command buttons ----------
+function copyCmd(id, btn) {
+  var text = document.getElementById(id).textContent;
+  navigator.clipboard.writeText(text).then(function () {
+    var orig = btn.innerHTML;
+    btn.innerHTML = '<svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M20 6 9 17l-5-5"/></svg> Copied';
+    setTimeout(function () { btn.innerHTML = orig; }, 2000);
+  });
+}

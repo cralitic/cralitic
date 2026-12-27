@@ -470,25 +470,64 @@
           <div class="download-mark">
             <img src="assets/cralitic-logo.png" alt="Cralitic logo">
           </div>
-          <div class="eyebrow">Cralitic 2.0.0 · UI 1</div>
+          <div class="eyebrow">Cralitic 2.0.0</div>
           <h2>Browse lighter. Keep everything close.</h2>
           <p>Built for macOS and Windows. Download the build that matches your machine and bring your tools with you.</p>
-          <div class="download-actions">
+
+          <div class="dl-tabs" role="tablist" aria-label="Choose your platform">
+            <button class="dl-tab active" role="tab" aria-selected="true" aria-controls="tab-mac" id="btn-mac">
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M18.71 19.5c-.83 1.24-1.71 2.45-3.05 2.47-1.34.03-1.77-.79-3.29-.79-1.53 0-2 .77-3.27.82-1.31.05-2.3-1.32-3.14-2.53C4.25 17 2.94 12.45 4.7 9.39c.87-1.52 2.43-2.48 4.12-2.51 1.28-.02 2.5.87 3.29.87.78 0 2.26-1.07 3.8-.91.65.03 2.47.26 3.64 1.98-.09.06-2.17 1.28-2.15 3.81.03 3.02 2.65 4.03 2.68 4.04-.03.07-.42 1.44-1.38 2.83M13 3.5c.73-.83 1.94-1.46 2.94-1.5.13 1.17-.34 2.35-1.04 3.19-.69.85-1.83 1.51-2.95 1.42-.15-1.15.41-2.35 1.05-3.11z"/></svg>
+              macOS
+            </button>
+            <button class="dl-tab" role="tab" aria-selected="false" aria-controls="tab-win" id="btn-win">
+              <svg viewBox="0 0 24 24" width="16" height="16" aria-hidden="true" fill="currentColor"><path d="M3 5.557L10.373 4.5v7.144H3V5.557zm0 12.886L10.373 19.5v-7.144H3v5.087zm7.933-13L21 2v9.644h-10.067V5.443zm0 13.557L21 22v-9.644H10.933V19z"/></svg>
+              Windows
+            </button>
+          </div>
+
+          <div class="dl-panel active" id="tab-mac" role="tabpanel" aria-labelledby="btn-mac">
             <a class="btn btn-primary" href="https://github.com/cralitic/cralitic/releases/download/v2.0.0/Cralitic-2.0.0-macOS-arm64.dmg" download>
               <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M8 11l4 4 4-4M5 19h14"/></svg>
               Download for macOS
             </a>
-            <a class="btn btn-ghost" href="https://github.com/cralitic/cralitic/releases/download/v2.0.0/Cralitic-2.0.0-Windows-x64.exe" download>
-              <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M8 11l4 4 4-4M5 19h14"/></svg>
-              Download for Windows
-            </a>
+            <p class="dl-platform-note">Apple silicon · macOS 11 or later · DMG · 116 MB</p>
+            <ol class="install-steps">
+              <li>Open the downloaded <strong>Cralitic-2.0.0-macOS-arm64.dmg</strong> and drag Cralitic to your Applications folder.</li>
+              <li>The first time you open it, macOS will show <em>"Cralitic is damaged and can't be opened."</em> This is a Gatekeeper warning for unsigned apps — the file is fine.</li>
+              <li>Open <strong>Terminal</strong> (search Spotlight for it) and run this command to clear the flag:
+                <div class="code-block">
+                  <code id="mac-cmd">xattr -cr /Applications/Cralitic.app</code>
+                  <button class="copy-btn" onclick="copyCmd('mac-cmd', this)" aria-label="Copy command">
+                    <svg viewBox="0 0 24 24" width="14" height="14" aria-hidden="true"><path d="M8 4H6a2 2 0 0 0-2 2v12a2 2 0 0 0 2 2h8a2 2 0 0 0 2-2v-2M8 4a2 2 0 0 1 2-2h4a2 2 0 0 1 2 2v0a2 2 0 0 1-2 2h-4a2 2 0 0 1-2-2zM16 12h6m-3-3 3 3-3 3"/></svg>
+                    Copy
+                  </button>
+                </div>
+              </li>
+              <li>Open Cralitic normally from Applications — it will launch without any warning.</li>
+            </ol>
+            <p class="install-note">For every future update, run the same <code>xattr -cr /Applications/Cralitic.app</code> command after installing the new version.</p>
           </div>
-          <div class="download-meta">
-            <span>macOS · Apple silicon (DMG)</span>
-            <span>Windows · x64 installer (EXE)</span>
-            <a href="https://github.com/cralitic/cralitic/releases/download/v2.0.0/Cralitic-2.0.0-Windows-Portable-x64.exe" download>Windows Portable</a>
+
+          <div class="dl-panel" id="tab-win" role="tabpanel" aria-labelledby="btn-win">
+            <div class="dl-win-btns">
+              <a class="btn btn-primary" href="https://github.com/cralitic/cralitic/releases/download/v2.0.0/Cralitic-2.0.0-Windows-x64.exe" download>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M8 11l4 4 4-4M5 19h14"/></svg>
+                Download for Windows
+              </a>
+              <a class="btn btn-ghost" href="https://github.com/cralitic/cralitic/releases/download/v2.0.0/Cralitic-2.0.0-Windows-Portable-x64.exe" download>
+                <svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11M8 11l4 4 4-4M5 19h14"/></svg>
+                Portable (no install)
+              </a>
+            </div>
+            <p class="dl-platform-note">Windows x64 · Installer or portable EXE · ~116 MB</p>
+            <ol class="install-steps">
+              <li>Run the downloaded <strong>Cralitic-2.0.0-Windows-x64.exe</strong> installer.</li>
+              <li>Windows SmartScreen may show <em>"Windows protected your PC."</em> This appears for apps without a code-signing certificate. Click <strong>More info</strong>, then <strong>Run anyway</strong>.</li>
+              <li>Follow the installer prompts. Cralitic will appear in your Start menu when done.</li>
+            </ol>
+            <p class="install-note">The portable version needs no installation — just run the EXE directly and Cralitic will start.</p>
           </div>
-          <p class="fine-print">Run <code>npm run pack:all</code> in the Cralitic project to rebuild and update these links automatically.</p>
+
         </div>
       </div>
     </section>
